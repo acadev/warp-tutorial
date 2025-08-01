@@ -1,0 +1,22 @@
+Bacformer/
+
+# Model checkpoints and large files
+*.pt
+*.pth
+*.h5
+outputs/
+test_outputs/
+bvbrc_data/
+bvbrc_dataset/
+test_data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+
+# Wandb logs
+wandb/
